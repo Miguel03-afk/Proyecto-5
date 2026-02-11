@@ -1,3 +1,4 @@
-import {add} from "./dato1.js"
+import { add } from "./dato1.js"
 
-console.log(add(10, 20))
+const resultado = add(10, 20)
+console.log("Resultado:", resultado)
